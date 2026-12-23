@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "PG",
+  "name": "Papua New Guinea"
+ },
+ "at": "2026-12-23T02:43:48Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 145,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 145,
+   "bytes": 11986,
+   "south": -10.3075,
+   "north": -3.1222
+  }
+ ],
+ "bytes": 11986,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 1,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1,
+    "bytes": 534
+   }
+  ],
+  "bytes": 534,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

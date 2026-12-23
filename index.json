@@ -4,61 +4,70 @@
   "iso": "PG",
   "name": "Papua New Guinea"
  },
- "at": "2026-12-09T20:09:16Z",
+ "at": "2026-12-23T02:43:48Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 27767,
+ "count": 27777,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 12572,
-   "bytes": 899784,
+   "count": 12573,
+   "bytes": 899786,
    "south": -11.6763,
    "north": -6.3456
   },
   {
    "file": "places/part-0002.json",
-   "count": 12587,
-   "bytes": 899754,
+   "count": 12586,
+   "bytes": 899763,
    "south": -6.3456,
-   "north": -3.6655
+   "north": -3.6669
   },
   {
    "file": "places/part-0003.json",
-   "count": 2608,
-   "bytes": 185448,
-   "south": -3.6656,
+   "count": 2618,
+   "bytes": 186101,
+   "south": -3.6669,
    "north": -0.7578
   }
  ],
- "bytes": 1984986,
+ "bytes": 1985650,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 14845,
+  "count": 14863,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 13700,
-    "bytes": 899802,
+    "bytes": 899761,
     "south": -11.6356,
-    "north": -3.6095
+    "north": -3.6152
    },
    {
     "file": "cities/part-0002.json",
-    "count": 1145,
-    "bytes": 75527,
-    "south": -3.6096,
+    "count": 1163,
+    "bytes": 76745,
+    "south": -3.6153,
     "north": -1.2425
    }
   ],
-  "bytes": 975329
+  "bytes": 976506
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T02:43:48Z",
+  "count": 145,
+  "routes": 1,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-pg",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 10921
+ "cells": 10868
 }

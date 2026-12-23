@@ -4,8 +4,9 @@ The named places and the cities of **Papua New Guinea** (PG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 27,767 places in 3 part(s) of this repository
-- 14,845 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 27,777 places in 3 part(s) of this repository
+- 14,863 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 145 transport stops and 1 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **21 cities**, **122 towns** and 14,702 smaller settlements, 14,845 rows in all:
+The cities and towns this repository names — **21 cities**, **122 towns** and 14,720 smaller settlements, 14,863 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
